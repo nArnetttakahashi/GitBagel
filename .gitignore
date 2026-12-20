@@ -1,1 +1,5 @@
-/build/
+bin/
+target/
+*.class
+.DS_Store
+.metadata/
