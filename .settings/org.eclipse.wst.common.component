@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><project-modules id="moduleCoreId" project-version="1.5.0">
+        
+    <wb-module deploy-name="RockyMountainBagel">
+                
+        <wb-resource deploy-path="/" source-path="/src/main/webapp" tag="defaultRootSource"/>
+                
+        <wb-resource deploy-path="/WEB-INF/classes" source-path="/src/main/java"/>
+        <dependent-module archiveName="jakarta.servlet.jsp.jstl-3.0.1.jar" deploy-path="/WEB-INF/lib" handle="module:/classpath/lib//Applications/Data/Personal/JOB/IT転職２０２６/Programming/jakarta.servlet.jsp.jstl-3.0.1.jar">
+            <dependency-type>uses</dependency-type>
+        </dependent-module>
+        <dependent-module archiveName="postgresql-42.7.15.jar" deploy-path="/WEB-INF/lib" handle="module:/classpath/lib//Applications/Data/Personal/JOB/IT転職２０２６/Programming/postgresql-42.7.15.jar">
+            <dependency-type>uses</dependency-type>
+        </dependent-module>
+        <dependent-module archiveName="jakarta.servlet.jsp.jstl-api-3.0.0.jar" deploy-path="/WEB-INF/lib" handle="module:/classpath/lib//Applications/Data/Personal/JOB/IT転職２０２６/Programming/jakarta.servlet.jsp.jstl-api-3.0.0.jar">
+            <dependency-type>uses</dependency-type>
+        </dependent-module>
+                
+        <property name="context-root" value="RockyMountainBagel"/>
+                
+        <property name="java-output-path" value="/RockyMountainBagel/build/classes"/>
+            
+    </wb-module>
+    
+</project-modules>
